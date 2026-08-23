@@ -180,7 +180,7 @@
   /* ---- BACK TO TOP ---- */
   .back-to-top {
     display: inline-flex; align-items: center; gap: 4px; margin-top: 28px;
-    font-family: var(--db-font-body); font-size: 11.5px; font-weight: 600;
+    padding: 10px 2px; font-family: var(--db-font-body); font-size: 11.5px; font-weight: 600;
     color: var(--db-muted); text-decoration: none; letter-spacing: 0.02em;
   }
   .back-to-top:hover { color: var(--db-primary); }
@@ -197,12 +197,11 @@
   @media (max-width: 720px) {
     .inner { padding: 0 24px 0 30px; }
     .hero h1 { font-size: 32px; }
-    .db-data-table { font-size: 11px; position: relative; }
+    .db-data-table { font-size: 11px; position: relative; padding-top: 22px; }
     .db-data-table::after {
-      content: '\21C4 swipe'; position: absolute; top: 6px; right: 8px;
+      content: '\21C4 swipe'; position: absolute; top: 4px; right: 8px;
       font-family: var(--db-font-body); font-size: 9px; font-weight: 600;
       letter-spacing: 0.06em; text-transform: uppercase; color: var(--db-muted);
-      background: rgba(255,255,255,0.88); padding: 2px 6px; border-radius: 3px;
       pointer-events: none;
     }
   }
@@ -233,7 +232,7 @@
   }
   .gate-card p { font-size: 13px; color: var(--db-muted); margin-bottom: 20px; line-height: 1.5; }
   .gate-card input[type="password"] {
-    width: 100%; padding: 10px 12px; font-size: 14px; font-family: var(--db-font-body);
+    width: 100%; padding: 10px 12px; font-size: 16px; font-family: var(--db-font-body);
     border: 1px solid var(--db-line); border-radius: var(--db-radius); margin-bottom: 12px; outline: none;
   }
   .gate-card input[type="password"]:focus { border-color: var(--db-primary); }
